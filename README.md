@@ -34,6 +34,8 @@
 - **Easy Navigation**: Simple, intuitive interface to explore the wiki
 - **Ask Feature**: Chat with your repository using RAG-powered AI to get accurate answers
 - **DeepResearch**: Multi-turn research process that thoroughly investigates complex topics
+- **Presentation Slides**: Auto-generate marketing-quality HTML presentation slides from any repo's documentation
+- **Workshop Generator**: Create hands-on learning tutorials with progressive exercises and real code examples
 - **Multiple Model Providers**: Support for Google Gemini, OpenAI, OpenRouter, and local Ollama models
 - **Flexible Embeddings**: Choose between OpenAI, Google AI, or local Ollama embeddings for optimal performance
 
